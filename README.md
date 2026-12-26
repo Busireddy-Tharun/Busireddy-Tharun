@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Tharun Kumar Reddy Busireddy 👋
 
-<!--
-**Busireddy-Tharun/Busireddy-Tharun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Business Analyst
 
-Here are some ideas to get you started:
+MSc Engineering Management graduate with a Computer Science background.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about data analytics, business intelligence and transforming data into meaningful business insights.
+
+### 🎓 Education
+- MSc Engineering Management – Arden University, Germany
+- B.Tech Computer Science Engineering – Saveetha School of Engineering
+
+### 💻 Technical Skills
+- Python – Intermediate
+- SQL – Basic
+- Microsoft Excel – Basic
+- Power BI – Basic
+- Tableau – Basic
+
+### 🚀 Current Learning Goals
+- SQL for Data Analysis
+- Python for Data Cleaning
+- Power BI Dashboard Development
+- Business Analysis and Reporting
+
+### 📊 Portfolio Projects
+Coming soon! I'm currently building practical projects.
+
+### 📫 Contact
+- Email: busireddytharunreddy@gmail.com
+- LinkedIn:https://www.linkedin.com/in/tharunreddy-busireddy-158370369 
+
+---
+*Learning | Building | Growing* 🚀
