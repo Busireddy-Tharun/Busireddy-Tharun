@@ -28,7 +28,7 @@ Coming soon! I'm currently building practical projects.
 
 ### 📫 Contact
 - Email: busireddytharunreddy@gmail.com
-- LinkedIn:https://www.linkedin.com/in/tharunreddy-busireddy-158370369 
+- LinkedIn:https://www.linkedin.com/in/tharun-kumar-reddy-busireddy-02774a241?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 
 ---
 *Learning | Building | Growing* 🚀
